@@ -90,6 +90,7 @@ Full-stack campus marketplace database system with secure backend integration an
 - Implemented secure CRUD operations using PHP and OCI8 with bind variables  
 - Built multi-table joins and aggregations to generate sales reports and customer insights  
 
+---
 
 ### TheGleanAuto — Trip Recommendation Platform
 <p align="center">
